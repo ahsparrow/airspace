@@ -1,3 +1,18 @@
+# ARCHIVE
+
+This project is no longer maintained.
+
+Airspace data for ASSelect is now generated directly from the digital
+version of the UK AIP.
+
+If you are looking for simple airspace data to use with your own
+application you can get the latest ASSelect data in GeoJSON format
+from <https://asselect.uk/airspace.geojson>. (And similarly for
+rat.geojson and loa.geojson.)
+
+If you are interested in how the new data is generated see
+[GitHub](https://github.com/ahsparrow/aip_airspace).
+
 ## Airspace data for the United Kingdom
 
 Airspace data in YAIXM format.
